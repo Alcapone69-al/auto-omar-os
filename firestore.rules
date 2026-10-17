@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Conta única da oficina: só quem entrou com o e-mail/palavra-passe da Auto Omar lê e escreve.
+    match /{document=**} {
+      allow read, write: if request.auth != null;
+    }
+  }
+}

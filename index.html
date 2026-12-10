@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auto Omar, oficina em Nampula</title>
+<meta name="claude:search" content="Website da oficina Auto Omar, em Nampula: pintura, polimento, bate-chapa, mecânica e acessórios. Mostra uma reparação real por fases ao deslizar, comparação antes e depois, equipa, horário e pedido de orçamento por WhatsApp.">
+<meta name="description" content="Oficina em Nampula: pintura automóvel, polimento, bate-chapa, mecânica e acessórios. Peça o seu orçamento pelo WhatsApp +258 84 876 2172.">
+<link rel="canonical" href="https://alcapone69-al.github.io/auto-omar/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_MZ">
+<meta property="og:title" content="Auto Omar · Pintura, polimento e bate-chapa em Nampula">
+<meta property="og:description" content="Garantimos o melhor para a sua viatura. Peça o seu orçamento pelo WhatsApp.">
+<meta property="og:image" content="https://alcapone69-al.github.io/auto-omar/img/og.jpg">
+<meta name="theme-color" content="#0d0d0f">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoBodyShop","name":"Auto Omar","slogan":"Garantimos o melhor para sua viatura!","telephone":"+258848762172","image":"https://alcapone69-al.github.io/auto-omar/img/og.jpg","url":"https://alcapone69-al.github.io/auto-omar/","address":{"@type":"PostalAddress","addressLocality":"Nampula","addressCountry":"MZ"},"geo":{"@type":"GeoCoordinates","latitude":-15.110774,"longitude":39.250626},"hasMap":"https://maps.app.goo.gl/XT4Jm6WJ9PEztBhh7","sameAs":["https://instagram.com/autoomar_"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"13:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"14:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"14:00"}]}
+</script>
+<style>
+/* VOICE  occasion: a workshop that shows its work, few words
+   IDEA   a car masked for spraying: black film, masking tape, and one panel left bare
+   PICTURE the taped-off window onto the real work (video, then the bumper repair by stages)
+   COLOUR film black, masking-tape yellow, logo red; white over slate from the workshop wall; machine yellow
+   TYPE   Big Shoulders Display + Barlow
+   LAYOUT laptop: headline left, taped window right. Phone: window on top, headline under it */
+@font-face{font-family:"Barlow";font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-weight:500;font-display:swap;src:url(fonts/barlow-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Big Shoulders Display";font-weight:800;font-display:swap;src:url(fonts/big-shoulders-display-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Big Shoulders Display";font-weight:900;font-display:swap;src:url(fonts/big-shoulders-display-latin-900-normal.woff2) format("woff2")}
+:root{color-scheme:light;--film:#0d0d0f;--film2:#19191d;--tape:#eadd98;--red:#d11f2e;--white:#fff;--slate:#3d4350;--ink:#141416;--soft:#b9bac0;--mach:#f2b23a;
+--d:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;--b:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;--pad:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--film);color:#fff;font:400 17px/1.55 var(--b);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--d);font-weight:900;text-transform:uppercase;line-height:.95;margin:0;text-wrap:balance}
+h2{font-size:clamp(40px,5.6vw,76px)}
+p{margin:0;text-wrap:pretty}
+.in{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:4px;background:var(--red);color:#fff;font:600 17px/1.1 var(--b);text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#b31724}
+.btn svg{width:21px;height:21px;flex:none}
+.btn.line{background:none;box-shadow:inset 0 0 0 2px currentColor}
+.btn.line:hover{background:rgba(255,255,255,.1)}
+:focus-visible{outline:3px solid var(--tape);outline-offset:3px}
+.light :focus-visible{outline-color:var(--red)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;color:#000;padding:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* topo */
+.top{position:fixed;inset:0 0 auto;z-index:40;background:rgba(13,13,15,.94)}
+.top .in{display:flex;align-items:center;gap:30px;height:66px}
+.top img{width:184px;height:auto}
+.top nav{display:flex;gap:26px;margin-left:auto}
+.top nav a{text-decoration:none;font-weight:500;font-size:16px;padding:10px 0}
+.top nav a:hover{color:var(--tape)}
+.top .btn{min-height:44px;padding:0 18px;font-size:16px}
+@media(max-width:860px){.top nav{display:none}.top .in{height:58px}.top .btn{margin-left:auto;padding:0 14px}.top img{width:140px}}
+
+/* abertura */
+.hero{position:relative;padding-top:66px;background:var(--film);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url(img/plastico.webp) center/cover;opacity:.42}
+.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,4vw,64px);align-items:center;min-height:min(calc(100svh - 66px),860px);padding-top:28px;padding-bottom:40px}
+h1{font-size:clamp(48px,7.2vw,108px)}
+.hero p.lead{font-size:clamp(17px,1.5vw,20px);max-width:33em;margin:22px 0 28px;color:#e4e4e8}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.now{display:flex;align-items:center;gap:10px;margin-top:26px;font-weight:500;color:#e4e4e8}
+.dot{width:11px;height:11px;border-radius:50%;background:#8b8c93;flex:none}
+.dot.on{background:#2fbf63}.dot.pause{background:var(--tape)}
+.win{position:relative;height:min(78svh,700px)}
+.win .cut{position:absolute;inset:0;clip-path:polygon(9% 8%,95% 3%,90% 58%,97% 96%,26% 93%,4% 66%);background:#555}
+.win video,.win .cut>img{width:100%;height:100%;object-fit:cover}
+.win>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.vp{position:absolute;right:13%;bottom:9%;min-height:44px;padding:0 14px;border:0;border-radius:4px;background:rgba(13,13,15,.8);color:#fff;font:500 15px var(--b);cursor:pointer}
+@media(max-width:760px){.hero{padding-top:58px}.hero .in{grid-template-columns:minmax(0,1fr);gap:16px;min-height:0;padding-top:12px;padding-bottom:34px}.win{order:-1;height:34svh;min-height:240px;margin:0 -6px}.hero p.lead{margin:14px 0 20px}.acts .btn{flex:1 1 auto}}
+
+/* o trabalho, fase a fase */
+.story{position:relative;height:460vh;background:var(--film)}
+.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;padding-top:66px}
+.pin .in{height:100%;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(30px,6vw,100px);align-items:center}
+.frame{position:relative;height:min(calc(100svh - 130px),780px);aspect-ratio:1114/1680}
+.frame .ph{position:absolute;inset:0;overflow:hidden;background:#222}
+.frame .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame .ph img+img{-webkit-mask-image:linear-gradient(102deg,#000 calc(var(--w,0%) - 22%),transparent var(--w,0%));mask-image:linear-gradient(102deg,#000 calc(var(--w,0%) - 22%),transparent var(--w,0%))}
+.tp{position:absolute;background:var(--tape)}
+.tp.a{left:-5%;right:-3%;top:-13px;height:26px;transform:rotate(-.5deg)}
+.tp.b{left:-3%;right:-6%;bottom:-13px;height:26px;transform:rotate(.4deg)}
+.tp.c{top:-3%;bottom:-2%;left:-13px;width:26px;transform:rotate(.25deg)}
+.tp.d{top:-2%;bottom:-3%;right:-13px;width:26px;transform:rotate(-.25deg)}
+.pin h2{font-size:clamp(36px,4.5vw,62px);margin-bottom:clamp(14px,3vh,30px)}
+.steps{list-style:none;margin:0;padding:0}
+.steps button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;padding:9px 0;min-height:44px;border-bottom:1px solid #34343a;color:var(--soft)}
+.steps button:focus-visible{outline:3px solid var(--tape)}
+.steps b{display:block;font:800 27px/1.05 var(--d);text-transform:uppercase}
+.steps span{display:block;max-height:0;overflow:hidden;opacity:0;transition:max-height .35s,opacity .35s;max-width:34em}
+.steps .on button{color:#fff}
+.steps .on b{color:var(--tape)}
+.steps .on span{max-height:90px;opacity:1}
+@media(max-width:760px){.story{height:420vh}.pin{padding-top:68px}.pin .in{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;gap:0;padding-bottom:88px}
+.pin .side{display:contents}.pin h2{grid-row:1;font-size:33px;margin:0 0 24px}.frame{grid-row:2;height:100%;width:auto;max-width:78vw;justify-self:center;aspect-ratio:auto;width:78vw}
+.steps{grid-row:3;margin-top:24px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));column-gap:6px;position:relative;padding-top:104px}
+.steps button{min-height:44px;padding:0;border:0}.steps button::after{content:"";display:block;height:5px;background:#3a3a41;margin-top:19px}.steps .on button::after,.steps .past button::after{background:var(--tape)}
+.steps b,.steps span{position:absolute;left:0;right:0;top:0;opacity:0;transition:none}.steps .on b{opacity:1;font-size:29px}.steps span{top:32px;max-height:none;pointer-events:none;font-size:16px;line-height:1.4}}
+
+/* antes e depois */
+.light{background:#fff;color:var(--ink)}
+.sec{padding-block:clamp(64px,8vw,120px)}
+.ba .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:clamp(28px,6vw,90px);align-items:center}
+.ba p{font-size:19px;max-width:30em;margin:20px 0 28px}
+.cmp{position:relative;aspect-ratio:5/6;overflow:hidden;--c:50%;touch-action:pan-y;background:#333}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.cmp .af{clip-path:inset(0 0 0 var(--c))}
+.cmp i{position:absolute;top:0;bottom:0;left:var(--c);width:4px;margin-left:-2px;background:#fff;pointer-events:none}
+.cmp i::after{content:"";position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23141416' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center/28px no-repeat;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.cmp em{position:absolute;top:16px;font:800 22px/1 var(--d);text-transform:uppercase;padding:8px 14px;background:var(--tape);color:var(--ink);pointer-events:none}
+.cmp em:first-of-type{left:16px}.cmp em:last-of-type{right:16px}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.cmp:focus-within{outline:3px solid var(--red);outline-offset:3px}
+@media(max-width:860px){.ba .in{grid-template-columns:minmax(0,1fr)}}
+
+/* serviços, sobre a parede da oficina */
+.svc{background:linear-gradient(#fff 0 46%,var(--slate) 46%);color:var(--ink);padding-top:0}
+.svc h2{margin-bottom:34px}.svc{scroll-margin-top:110px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{background:var(--film);color:#fff;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.card div{padding:24px 26px 28px;display:flex;flex-direction:column;gap:10px;align-items:flex-start;flex:1}
+.card h3{font-size:clamp(34px,3.6vw,50px)}
+.ask{margin-top:auto;display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:5px;text-decoration-thickness:2px}
+.card .ask{color:var(--tape)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,4vw,56px);margin-top:44px;color:#fff}
+.three>div{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.three h3{font-size:36px}
+@media(max-width:760px){.svc{background:linear-gradient(#fff 0 22%,var(--slate) 22%)}.two,.three{grid-template-columns:minmax(0,1fr)}}
+
+/* máquinas */
+.mac{background:var(--mach);color:var(--ink)}
+.mac .hd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 60px;align-items:end;margin-bottom:34px}
+.mac p{font-size:19px;max-width:32em}
+.pair{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:18px}
+figure{margin:0}.pair img{width:100%;height:clamp(280px,36vw,470px);object-fit:cover}
+figcaption{font-weight:600;padding-top:10px}
+.mac .btn{background:var(--ink);margin-top:28px}
+@media(max-width:760px){.mac .hd,.pair{grid-template-columns:minmax(0,1fr)}.pair img{height:auto}}
+
+/* equipa */
+.team{background:#fff;color:var(--ink);padding-top:clamp(64px,8vw,110px)}
+.team .hd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 60px;align-items:end;margin-bottom:36px}
+.team p{font-size:19px;max-width:32em}
+.team .ph{overflow-x:auto;scrollbar-width:none}
+.team img{width:100%;height:auto;max-width:none}
+@media(max-width:760px){.team .hd{grid-template-columns:minmax(0,1fr)}.team img{width:185vw}}
+
+/* orçamento */
+.quote{background:var(--film)}
+.quote .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(30px,6vw,90px);align-items:start}
+fieldset{border:0;padding:0;margin:30px 0 22px}
+legend,.f label{font-weight:600;margin-bottom:9px;padding:0;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{position:relative}
+.chips input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:46px;padding:0 18px;border:2px solid #55565d;border-radius:4px;font-weight:500}
+.chips input:checked+span{background:var(--tape);border-color:var(--tape);color:var(--ink);font-weight:600}
+.chips input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+.f{margin-bottom:18px}
+.f input,.f textarea{width:100%;font:400 17px/1.4 var(--b);color:#fff;background:var(--film2);border:2px solid #55565d;border-radius:4px;padding:13px 14px}
+.f input::placeholder,.f textarea::placeholder{color:#a5a6ad}
+.f input:focus,.f textarea:focus{border-color:var(--tape);outline:0}
+.msg{background:#0b141a;border-radius:10px;padding:22px;position:sticky;top:90px}
+.msg h3{font:600 17px/1.3 var(--b);text-transform:none;margin-bottom:14px}
+.bub{background:#005c4b;border-radius:10px 2px 10px 10px;padding:13px 15px;white-space:pre-wrap;overflow-wrap:anywhere;margin-bottom:18px;min-height:130px}
+.msg .btn{width:100%;background:#25d366;color:#06240f}
+.msg .btn:hover{background:#3be37a}
+.msg small{display:block;font-size:15px;color:#d0d1d6;margin-top:12px}
+@media(max-width:860px){.quote .in{grid-template-columns:minmax(0,1fr)}.msg{position:static}}
+
+/* visita */
+.visit{background:#fff;color:var(--ink)}
+.visit .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(34px,6vw,100px)}
+.visit .now{color:var(--ink);margin:18px 0 20px;font-weight:600;font-size:19px}
+.visit .dot.pause{background:#c98a00}.visit .dot.on{background:#178a42}
+table{width:100%;border-collapse:collapse;font-size:18px}
+th,td{padding:14px 0;border-bottom:2px solid #e3e3e6;text-align:left;font-weight:500;vertical-align:top}
+td{text-align:right;font-weight:600;white-space:nowrap}
+tr.today th,tr.today td{color:var(--red)}
+dl{margin:18px 0 26px}dt{color:#5a5b62;margin-top:14px}dd{margin:0;font-size:21px;font-weight:600}
+dd a{text-underline-offset:5px}
+.visit .btn.line{color:var(--ink)}.visit .btn.line:hover{background:#f0f0f2}
+@media(max-width:760px){.visit .in{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--film);padding:56px 0 64px}
+footer .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:30px}
+footer img{width:min(300px,70vw);height:auto}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 26px}
+footer nav a{display:inline-flex;align-items:center;min-height:44px}
+.dock{display:none}
+@media(max-width:760px){.win g:first-of-type{stroke-width:15}.tp.a,.tp.b{height:16px}.tp.a{top:-8px}.tp.b{bottom:-8px}.tp.c,.tp.d{width:16px}.tp.c{left:-8px}.tp.d{right:-8px}.dock{transition:transform .25s}.dock.off{transform:translateY(110%);visibility:hidden}.dock{display:block;position:fixed;inset:auto 0 0;z-index:39;padding:10px 14px 14px;background:rgba(13,13,15,.96)}.dock .btn{width:100%}.top .btn{display:none}.top .in{justify-content:center}footer{padding-bottom:120px}.quote{scroll-margin-top:0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></symbol></svg>
+
+<header class="top"><div class="in">
+  <a href="#conteudo" aria-label="Auto Omar, início"><img src="img/wordmark.svg" alt="Auto Omar" width="184" height="16"></a>
+  <nav aria-label="Principal"><a href="#trabalho">O trabalho</a><a href="#servicos">Serviços</a><a href="#equipa">Equipa</a><a href="#visita">Horário e local</a></nav>
+  <a class="btn" href="#orcamento">Pedir orçamento</a>
+</div></header>
+
+<main id="conteudo">
+<section class="hero"><div class="in">
+  <div>
+    <h1>Pintura, polimento e bate-chapa em Nampula</h1>
+    <p class="lead">Garantimos o melhor para a sua viatura, do risco no para-choques à máquina inteira. Mostre-nos o estrago pelo WhatsApp e peça o seu orçamento.</p>
+    <div class="acts"><a class="btn" data-wa target="_blank" rel="noopener" href="https://wa.me/258848762172"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a><a class="btn line" href="#trabalho">Ver o trabalho</a></div>
+    <div class="now"><i class="dot" data-dot></i><span data-status>Seg a sex 9h–13h e 14h–18h, sáb 8h–14h</span></div>
+  </div>
+  <div class="win">
+    <div class="cut"><video id="vid" src="video/cabine.mp4" poster="img/cabine.jpg" muted loop playsinline autoplay aria-label="Viatura isolada com plástico e fita, acabada de receber a cor"></video></div>
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#eadd98" stroke-width="24"><path vector-effect="non-scaling-stroke" d="M4 8.4L99 2.7"/><path vector-effect="non-scaling-stroke" d="M95.4 -1L89.8 60"/><path vector-effect="non-scaling-stroke" d="M89.6 55L97.6 100"/><path vector-effect="non-scaling-stroke" d="M100 96.3L22 92.8"/><path vector-effect="non-scaling-stroke" d="M28.5 96L2 63"/><path vector-effect="non-scaling-stroke" d="M3.6 69L9.4 4"/></g><g fill="none" stroke="#a99543" stroke-opacity=".28" stroke-width="2"><path vector-effect="non-scaling-stroke" d="M4 9.4L99 3.7M94.6 2L89 59M4.4 67L10.2 6"/></g></svg>
+    <button class="vp" id="vp" type="button">Pausar vídeo</button>
+  </div>
+</div></section>
+
+<section class="story" id="trabalho" aria-label="Um para-choques, fase a fase"><div class="pin"><div class="in">
+  <div class="frame"><div class="ph" id="ph">
+    <img src="img/fase-1.webp" alt="Para-choques de uma pick-up cinzenta com riscos fundos">
+    <img src="img/fase-2.webp" alt="Massa aplicada sobre a zona riscada">
+    <img src="img/fase-3.webp" alt="Viatura isolada com plástico preto e fita, zona lixada">
+    <img src="img/fase-4.webp" alt="Primário cinzento aplicado na zona reparada">
+    <img src="img/fase-5.webp" alt="Para-choques inteiro com a nova cor, ainda mate">
+    <img src="img/fase-6.webp" alt="Para-choques pronto, brilhante e sem riscos, com os faróis acesos">
+  </div><i class="tp a"></i><i class="tp b"></i><i class="tp c"></i><i class="tp d"></i></div>
+  <div class="side">
+    <h2>Um para-choques, do risco ao brilho</h2>
+    <ol class="steps" id="steps">
+      <li class="on"><button type="button"><b>O estrago</b><span>Riscos fundos no canto do para-choques. Foi assim que a pick-up chegou.</span></button></li>
+      <li><button type="button"><b>Massa</b><span>Enchemos os riscos para a superfície voltar a ficar lisa.</span></button></li>
+      <li><button type="button"><b>Lixa e isolamento</b><span>Lixamos e tapamos o resto da viatura, para a tinta ir só onde deve.</span></button></li>
+      <li><button type="button"><b>Primário</b><span>A base que segura a tinta nova e esconde a reparação.</span></button></li>
+      <li><button type="button"><b>Cor</b><span>O para-choques inteiro recebe a cor, para não ficar mancha.</span></button></li>
+      <li><button type="button"><b>Pronto</b><span>Brilho de volta, faróis acesos. Do risco não ficou sinal.</span></button></li>
+    </ol>
+  </div>
+</div></div></section>
+
+<section class="light sec ba"><div class="in">
+  <div><h2>Compare com os seus olhos</h2><p>A mesma pick-up, o mesmo canto, fotografados na nossa oficina. Arraste a linha para ver como entrou e como saiu.</p><a class="btn" href="#orcamento">Quero assim na minha viatura</a></div>
+  <div class="cmp" id="cmp"><img src="img/fase-1.webp" alt="Antes: para-choques riscado"><img class="af" src="img/fase-6.webp" alt="Depois: para-choques reparado e pintado"><em>Antes</em><em>Depois</em><i></i><input id="cmpr" type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois"></div>
+</div></section>
+
+<section class="sec svc" id="servicos"><div class="in">
+  <h2>O que fazemos</h2>
+  <div class="two">
+    <article class="card"><img loading="lazy" src="img/pintura.webp" alt="Para-choques acabado de pintar, rodeado de fita e plástico"><div><h3>Pintura automóvel</h3><p>Pintura total ou só da peça estragada, com acerto de cor e acabamento uniforme.</p><a class="ask" href="#orcamento" data-s="Pintura">Pedir orçamento de pintura</a></div></article>
+    <article class="card"><img loading="lazy" src="img/polimento.webp" alt="Canto de uma pick-up polido, a refletir a luz"><div><h3>Polimento</h3><p>Tiramos os riscos finos e o aspecto baço, e a pintura volta a ter brilho de espelho.</p><a class="ask" href="#orcamento" data-s="Polimento">Pedir orçamento de polimento</a></div></article>
+  </div>
+  <div class="three">
+    <div><h3>Bate-chapa</h3><p>Amolgadelas e danos de colisão corrigidos, com a chapa pronta para pintar.</p><a class="ask" href="#orcamento" data-s="Bate-chapa">Pedir orçamento de bate-chapa</a></div>
+    <div><h3>Mecânica</h3><p>Diagnóstico, manutenção e reparação, na mesma oficina que trata da pintura.</p><a class="ask" href="#orcamento" data-s="Mecânica">Pedir orçamento de mecânica</a></div>
+    <div><h3>Acessórios</h3><p>Vendemos acessórios para a sua viatura. Diga-nos o que procura.</p><a class="ask" href="#orcamento" data-s="Acessórios">Pedir preço de acessórios</a></div>
+  </div>
+</div></section>
+
+<section class="sec mac"><div class="in">
+  <div class="hd"><h2>Também pintamos o que não cabe na garagem</h2><p>Buldózeres e outras máquinas de obra e de campo, do primário à cor final. Se é de metal e precisa de tinta, fale connosco.</p></div>
+  <div class="pair"><figure><img loading="lazy" src="img/maquina-1.webp" alt="Buldózer coberto de primário vermelho, com as peças sensíveis tapadas"><figcaption>Com o primário</figcaption></figure><figure><img loading="lazy" src="img/maquina-2.webp" alt="Buldózer pintado de amarelo, com os braços e as lagartas ainda em primário"><figcaption>A receber o amarelo</figcaption></figure></div>
+  <a class="btn" href="#orcamento" data-s="Máquina pesada">Pedir orçamento para uma máquina</a>
+</div></section>
+
+<section class="team" id="equipa">
+  <div class="in hd"><h2>A equipa que vai tratar da sua viatura</h2><p>Pintores, bate-chapas e mecânicos juntos na mesma casa. Confiança, experiência e excelência, de camisola vestida.</p></div>
+  <div class="ph" tabindex="0" role="group" aria-label="Fotografia da equipa"><img loading="lazy" src="img/equipa.webp" width="1524" height="720" alt="A equipa da Auto Omar, de polo branco e boné preto com o logótipo, em frente à oficina"></div>
+</section>
+
+<section class="sec quote" id="orcamento"><div class="in">
+  <form id="form">
+    <h2>Peça o seu orçamento</h2>
+    <fieldset><legend>De que precisa?</legend><div class="chips" id="chips"></div></fieldset>
+    <div class="f"><label for="car">A sua viatura</label><input id="car" name="car" autocomplete="off" placeholder="Marca, modelo e ano"></div>
+    <div class="f"><label for="dmg">O que aconteceu</label><textarea id="dmg" name="dmg" rows="3" placeholder="Por exemplo: porta riscada do lado do condutor"></textarea></div>
+  </form>
+  <div class="msg"><h3>A sua mensagem</h3><div class="bub" id="bub" aria-live="polite"></div><a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/258848762172"><svg aria-hidden="true"><use href="#wa"/></svg>Abrir no WhatsApp</a><small>Junte fotos do estrago na conversa. O nosso número: +258 84 876 2172</small></div>
+</div></section>
+
+<section class="sec visit" id="visita"><div class="in light">
+  <div><h2>Passe pela oficina</h2><div class="now"><i class="dot" data-dot></i><span data-status></span></div>
+    <table><tbody id="hrs"><tr data-d="1 2 3 4 5"><th scope="row">Segunda a sexta</th><td>09:00–13:00<br>14:00–18:00</td></tr><tr data-d="6"><th scope="row">Sábado</th><td>08:00–14:00</td></tr><tr data-d="0"><th scope="row">Domingo</th><td>Fechado</td></tr></tbody></table></div>
+  <div><h2>Como chegar</h2><dl><dt>Localização</dt><dd>V7Q2+M78, Nampula</dd><dt>WhatsApp</dt><dd><a data-wa target="_blank" rel="noopener" href="https://wa.me/258848762172">+258 84 876 2172</a></dd><dt>Instagram</dt><dd><a href="https://instagram.com/autoomar_" target="_blank" rel="noopener">@autoomar_</a></dd></dl>
+    <div class="acts"><a class="btn" href="https://maps.app.goo.gl/XT4Jm6WJ9PEztBhh7" target="_blank" rel="noopener">Abrir no Google Maps</a></div></div>
+</div></section>
+</main>
+
+<footer><div class="in"><img loading="lazy" src="img/logo.svg" width="1200" height="574" alt="Auto Omar. Garantimos o melhor para sua viatura!"><nav aria-label="Rodapé"><a href="#trabalho">O trabalho</a><a href="#servicos">Serviços</a><a href="#equipa">Equipa</a><a href="#orcamento">Orçamento</a><a href="#visita">Horário e local</a></nav></div></footer>
+<div class="dock off" id="dock"><a class="btn" href="#orcamento"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const WA='https://wa.me/258848762172?text=',calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+$$('[data-wa]').forEach(a=>a.href=WA+encodeURIComponent('Olá Auto Omar! Gostaria de pedir um orçamento para a minha viatura.'));
+
+/* vídeo */
+const v=$('#vid'),vp=$('#vp'),lab=()=>vp.textContent=v.paused?'Ver vídeo':'Pausar vídeo';
+v.addEventListener('play',lab);v.addEventListener('pause',lab);
+vp.onclick=()=>v.paused?v.play().catch(()=>{}):v.pause();
+if(calm){v.removeAttribute('autoplay');v.pause()}else v.play().catch(lab);
+lab();
+
+/* fases: cada foto entra como uma passagem de pistola */
+const st=$('#trabalho'),im=$$('#ph img'),li=$$('#steps li');let cur=0;
+const scrub=()=>{const r=st.getBoundingClientRect(),len=r.height-innerHeight;if(r.top>innerHeight||r.bottom<0)return;
+ const p=Math.min(1,Math.max(0,-r.top/len))*5.35;
+ im.forEach((m,i)=>{if(!i)return;const t=Math.min(1,Math.max(0,(p-i+.7)/.6));m.style.setProperty('--w',(t*122).toFixed(1)+'%')});
+ const n=Math.min(5,Math.floor(p+.6));if(n!==cur){cur=n;li.forEach((l,i)=>{l.className=i===n?'on':i<n?'past':'';i===n?l.firstChild.setAttribute('aria-current','step'):l.firstChild.removeAttribute('aria-current')})}};
+let q=0;const req=()=>{if(!q)q=requestAnimationFrame(()=>{q=0;scrub()})};
+addEventListener('scroll',req,{passive:true});addEventListener('resize',req);scrub();
+li.forEach((l,i)=>l.firstElementChild.onclick=()=>{const len=st.offsetHeight-innerHeight;scrollTo({top:st.offsetTop+len*Math.min(1,i/5.35+.008),behavior:calm?'auto':'smooth'})});
+
+/* botão fixo no telemóvel: some na abertura e no formulário */
+const seen=new Set(),io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));$("#dock").classList.toggle("off",seen.size>0)},{rootMargin:"-15% 0px -15% 0px"});
+[$(".hero"),$("#orcamento")].forEach(e=>io.observe(e));
+
+/* antes e depois */
+$('#cmpr').oninput=e=>$('#cmp').style.setProperty('--c',e.target.value+'%');
+
+/* orçamento */
+const S=['Pintura','Polimento','Bate-chapa','Mecânica','Acessórios','Máquina pesada'];
+$('#chips').innerHTML=S.map((s,i)=>`<label><input type="radio" name="svc" id="svc${i}" value="${s}"${i?'':' checked'}><span>${s}</span></label>`).join('');
+const msg=()=>{const s=$('#chips input:checked').value,c=$('#car').value.trim(),d=$('#dmg').value.trim();
+ const t=`Olá Auto Omar! Gostaria de pedir um orçamento.\n\nServiço: ${s}`+(c?`\nViatura: ${c}`:'')+(d?`\nO que aconteceu: ${d}`:'');
+ $('#bub').textContent=t;$('#send').href=WA+encodeURIComponent(t)};
+$('#form').addEventListener('input',msg);$('#form').addEventListener('submit',e=>e.preventDefault());msg();
+$$('[data-s]').forEach(a=>a.addEventListener('click',()=>{const x=$$('#chips input').find(i=>i.value===a.dataset.s);if(x){x.checked=true;msg()}}));
+
+/* horário, sempre pela hora de Moçambique (UTC+2) */
+const H={1:[[540,780],[840,1080]],6:[[480,840]],0:[]};[2,3,4,5].forEach(d=>H[d]=H[1]);
+const D=['domingo','segunda','terça','quarta','quinta','sexta','sábado'],hm=m=>`${Math.floor(m/60)}h${m%60?String(m%60).padStart(2,'0'):''}`;
+const status=()=>{const n=new Date(Date.now()+72e5),d=n.getUTCDay(),m=n.getUTCHours()*60+n.getUTCMinutes();let t,c='';
+ const now=H[d].find(x=>m>=x[0]&&m<x[1]),nx=H[d].find(x=>x[0]>m);
+ if(now){t=`Aberto agora, até às ${hm(now[1])}`;c='on'}
+ else if(nx){const l=H[d].some(x=>x[1]<=m);t=l?`Hora de almoço, reabrimos às ${hm(nx[0])}`:`Fechado, abrimos hoje às ${hm(nx[0])}`;if(l)c='pause'}
+ else{let k=1;while(!H[(d+k)%7].length)k++;const e=(d+k)%7;t=`Fechado, abrimos ${k===1?'amanhã':D[e]} às ${hm(H[e][0][0])}`}
+ $$('[data-status]').forEach(e=>e.textContent=t);$$('[data-dot]').forEach(e=>e.className='dot '+c);
+ $$('#hrs tr').forEach(r=>r.className=r.dataset.d.split(' ').includes(String(d))?'today':'')};
+status();setInterval(status,30000);
+}
+</script>
+</body>
+</html>
